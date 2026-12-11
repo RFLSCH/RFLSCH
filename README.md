@@ -225,24 +225,15 @@ Desenvolvimento de scripts Bash, Python e PowerShell para administração, audit
 
 ---
 
-## Roadmap do portfólio público
+## Portfólio técnico | Technical Portfolio
 
-Este perfil está em evolução. Os seguintes repositórios demonstrativos estão planejados:
+Este espaço reúne conhecimentos, experiências e projetos
+relacionados à gestão de TI, infraestrutura, automação,
+monitoramento e desenvolvimento de soluções.
 
-- [ ] IT Governance Framework
-- [ ] IT Management KPIs
-- [ ] NOC Monitoring
-- [ ] IT Asset Management
-- [ ] Docker Infrastructure
-- [ ] IT Automation Scripts
-- [ ] Active Directory Toolkit
-- [ ] Linux Administration
-- [ ] IT Service Management
-- [ ] Knowledge Management
-- [ ] Database Performance
-- [ ] Cloud Infrastructure
-
-Os projetos públicos utilizarão exemplos independentes, ambientes demonstrativos e dados fictícios, preservando a confidencialidade de informações corporativas.
+Os materiais públicos são desenvolvidos com exemplos
+independentes e dados demonstrativos, respeitando a
+confidencialidade e a propriedade intelectual das organizações.
 
 ---
 
